@@ -1,24 +1,28 @@
 **TITLE**  
-The Ultimate Chess Surprise
+Space Trash: How Many Satellites Are Orbiting Us?
 
 **HOOK**  
-"Think a chess game is just a few moves? Think again—there are more possibilities than atoms in the whole universe!"
+Ever wondered how crowded space is? Let’s count the satellites!
 
 **SCRIPT_ENGLISH**  
-1. (Clip of a chessboard opening) "Hey TikTok! Did you know that a single game of chess can have an astronomical number of different outcomes?"  
-2. (Zoom in on a chess diagram) "Scientists call it the Shannon number—about 10 to the 120th power."  
-3. (Show a quick graphic of a galaxy and an atom count) "That's *more* than the 10^80 atoms we think are in the observable universe!"  
-4. (Back to the host) "So next time you play, remember: every move you make creates a universe of possibilities."  
-5. (Call to action) "Drop a comment with your favorite opening move—let’s see which one tops the list!"
+1. Did you know that more than 3,000 satellites are orbiting Earth right now?  
+2. That’s like a giant invisible city in the sky!  
+3. They’re used for GPS, weather, internet, and science.  
+4. But each new launch adds more “space junk.”  
+5. Scientists call it space debris—tiny pieces that can hit satellites.  
+6. In 2024, we launched 90 new satellites in one year alone!  
+7. That’s almost one new satellite every 4 days.  
+8. The next big challenge? Cleaning up the orbit so future tech stays safe.  
+9. Stay curious—our planet’s future may depend on it!
 
 **SCRIPT_BURMESE**  
-1. (သစ်သီးကလေးကစားနေတဲ့ကွက်တစ်ခု) "ဟယ်လို TikTok! တစ်ကစားထဲမှာ မဟုတ်တဲ့ အစီအစဉ်တွေ အရေအတွက်အလွန်ကြီးမားတယ်ဆိုတာသိသလား?"  
-2. (အင်္ဂါရပ်တစ်ခုထဲကို zoom) "သုတေသနသမားတွေက “Shannon number” လို့ခေါ်တယ်—10^120 အထိ။"  
-3. (ဂါလာကထဲက အာကာသတစ်ခုနဲ့ အနီတစ်ခုပုံထဲ) "ဒါက observable universe မှာရှိတဲ့ 10^80 အနီထက်လည်း ပိုကြီးတယ်!"  
-4. (အခန်းထဲသို့ပြန်သွား) "အဲ့ဒါနဲ့အတူသင်ကစားတဲ့အခါ တစ်ခုချင်းစီက တစ်ခုတည်းသောကမ္ဘာတစ်ခုကို ဖန်တီးတယ်။"  
-5. (လုပ်ဆောင်ချက်ခေါ်) "သင့်အကြိုက်ဆုံး opening move ကို comment ထားပါ—အဲဒါက ဘယ်လိုတစ်ခုထက်ထူးဆန်းသလိုလဲ!"
+1. မင်းကြည့်လို့ရသလား၊ လက်ရှိအချိန်တွင်ကမ္ဘာကြီးအပေါ်မှာ ၃,၀၀၀ ကျော် စတင်တပ်ဆင်ထားတဲ့ စက်ကိရိယာများရှိတယ်။  
+2. ဒါက များစွာသော မီးတောက်ထွားတဲ့ မိုးကွင်းအထဲက မျှော်လင့်ချက်တစ်ခုလိုပါ။  
+3. GPS၊ မိုးလေဝသ၊ အင်တာနက်၊ သိပ္ပံစမ်းသပ်မှုအတွက် အသုံးပြုကြတယ်။  
+4. သို့သော် တစ်ခုချင်းစီထပ်ထပ် တင်သွင်းရင် “အာကာသအထမ” လို့ ခေါ်တဲ့ အနာဂတ်ကောင်းကင်ကန်ထွက်လာတယ်။  
+5. သိပ္ပံပညာရှင်တွေက အဲဒီကို “space debris” လို့ ခေါ်တယ်။ အနည်းငယ်သော တစ်ကွဲထဲက မျိုးစုံကိရိယာတွေထိခိုက်နိုင်တဲ့ အရာ။  
+6. ၂၀၂၄ ခုနှစ်ကာလအတွင်း ၉၀ စတင်တပ်ဆင်သွားခဲ့တယ်။  
+7. ဒါဆို တစ်နေ့လျှင် မိုက်လုံးလေးက တစ်ခုတည်းတပ်ဆင်သွားတဲ့အထောက်အထားပါ။  
+8. အနာဂတ်အတွက် ဤအ
 
-**CAPTION**  
-Ever wondered how many ways you can play chess
-
-Generated UTC: Thu Dec  3 00:12:09 UTC 2026
+Generated UTC: Sat Dec  5 10:27:28 UTC 2026
