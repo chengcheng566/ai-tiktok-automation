@@ -1,10 +1,36 @@
 **TITLE**  
-The World's Largest Living Thing  
+Singing Sand Dunes – The Sahara’s Secret Sound  
 
 **HOOK**  
-Ever wonder what’s the biggest living thing on Earth? It’s not a whale or a tree… it’s a fungus!  
+Ever heard sand sing? Let’s find out why!  
 
 **SCRIPT_ENGLISH**  
-Meet the Armillaria ostoyae, a honey fungus in Oregon’s Blue Mountains. It covers 2,385 acres—about 3.5 square miles
+[Scene 1 – Close‑up of moving sand]  
+Voice‑over: “When wind blows over certain dunes, they can make a deep, low hum.”  
 
-Generated UTC: Tue Dec  8 13:00:28 UTC 2026
+[Scene 2 – Animated diagram of sand grains]  
+Voice‑over: “It happens because the sand grains are almost the same size and shape. They slide past each other like tiny gears, creating vibrations.”  
+
+[Scene 3 – Footage of a desert at sunset]  
+Voice‑over: “The most famous place is the Erg Chebbi in Morocco. It’s a huge dune that can be heard from miles away.”  
+
+[Scene 4 – You, holding a small sand sample]  
+You: “Try it at home—shake a handful of fine sand in a jar. You’ll feel the vibrations. That’s the same idea, but on a huge scale.”  
+
+[Scene 5 – Closing shot of the desert]  
+Voice‑over: “So next time you visit a desert, listen for the sand’s song. It’s nature’s own drum.”  
+
+**SCRIPT_BURMESE**  
+[အပိုင်း ၁ – ဆွဲထုတ်ထားသော မြစ်မီးအတှေ့]  
+အသံထွက်: “မိုးလေဝသကွဲလှဲတဲ့အခါ၊ တချို့သော dune များက တစ်သက်လှီးတဲ့ အသံထွက်နိုင်တယ်။”  
+
+[အပိုင်း ၂ – ဆွဲထုတ်ထားသော sand grains အလိုက်]  
+အသံထွက်: “ဒါက sand grains များသည် တူညီတဲ့အရွယ်အစား၊ ပုံစံရှိတဲ့အတွက်ဖြစ်တယ်။ သူတို့က တစ်ယောက်ချင်းစီက တစ်ယောက်အပေါ်တွင် လှိုင်းတစ်ခုတည်းက လှုပ်ရှားတဲ့အလိုက် လှုပ်ရှားတယ်။”  
+
+[အပိုင်း ၃ – ဆွဲထုတ်ထားသော desert sunset]  
+အသံထွက်: “အလွန်အမင်းသုံးသပ်တဲ့နေရာက Morocco ၏ Erg Chebbi dune ဖြစ်တယ်။ ဒါက မိုင်အနားကနေထောက်တဲ့ အသံထွက်တယ်။”  
+
+[အပိုင်း ၄ – မင်းက sand sample တစ်ခုကို ထုတ်ထားတဲ့အခါ]  
+မင်း: “အိမ်မှာ ကြိုးစားကြည့်ပါ – ဖယ်ရွယ်တဲ့ sand တစ်အထည်က ဖိလပ်တစ်ခုထဲထိုးပါ။ မင်းအာရုံတစ်ခုက လှုပ်ရှားမှုတွေကို ခံစားနိုင်မယ်။ ဒါက တစ်ကြီးလ
+
+Generated UTC: Wed Dec  9 14:35:40 UTC 2026
