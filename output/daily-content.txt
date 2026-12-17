@@ -1,20 +1,29 @@
 **TITLE**  
-Amazing Brain Power: Learn a New Language Anytime!
+The Giant Fungus That Covers 2,385 Acres!  
 
 **HOOK**  
-Did you know your brain can learn a new language even as an adult? Let me show you how!
+Did you know there’s a living thing that’s bigger than a city? It’s a fungus!  
 
 **SCRIPT_ENGLISH**  
-1. (Show a phone with a language app) "Your brain is like a muscle—it gets stronger with practice."  
-2. "Try 10 minutes a day of spaced‑repetition flashcards. The brain remembers better when you review just before you forget."  
-3. (Show a quick clip of a user practicing) "Mix listening, speaking, and writing. All parts work together."  
-4. "So pick a word, repeat it aloud, write it down, and listen to it again later. Repeat every day."  
-5. "Remember: it's never too late. Your brain is ready to grow!"
+1. Meet the world's largest organism.  
+2. It's a fungus called *Armillaria ostoyae*.  
+3. It lives under the forest floor in Oregon, USA.  
+4. The single colony covers 2,385 acres—about the size of a small country.  
+5. Scientists think it’s over 2,400 years old.  
+6. It spreads by sending out underground threads called mycelium.  
+7. These threads hunt for food and keep the forest healthy.  
+8. Next time you hike, remember you’re walking over a living super‑giant!  
 
 **SCRIPT_BURMESE**  
-1. (မိုဘိုင်းဖုန်းထဲကဘာသာစကားလေ့လာရေးအက်ပ်ပြသ) "သင့်မস্তिषက လက်တစ်လုံးလိုပါ။ လေ့ကျင့်လိုက်မယ်ဆိုရင် ပိုအားကောင်းလာတယ်။"  
-2. "နေ့စဉ် ၁၀ မိနစ်ခန့် spaced‑repetition flashcards သုံးပါ။ သင့်မस्तिषက မေ့မယ့်အခါ ပြန်လည်သုံးစွဲတဲ့အခါ ပိုမိုသိရှိတယ်။"  
-3. (လေ့ကျင့်နေတဲ့လူတစ်ယောက်ရဲ့ကလစ်ပြသ) "နားထောင်၊ ပြော၊ မေး၊ ရေးသုံးပါ။ အားလုံးအတူတကွလုပ်ပါတယ်။"  
-4. "အဓိကအချက်ကတော့ တစ်စကားလုံးကို တစ်ကြိမ်ထပ်တလဲလဲ ပြောပါ၊ ရ
+1. ကမ္ဘာအကြီးဆုံး အဖွဲ့အစည်းကိုတွေ့လိုက်ပါ။  
+2. ဤအဖွဲ့သည် *Armillaria ostoyae* ဟုခေါ်သော သစ်တောဖာလပ်ဖြစ်သည်။  
+3. ယင်းသည် အမေရိကန်ပြည်ထောင်စုအိုရီဂန်ပြည်နယ်ရှိ သစ်တောအောက်တွင် တည်ရှိသည်။  
+4. တစ်ခုတည်းသော ဂိုဏ်းက ၂,၃၈၅ ပင်လယ်ကွက် (acre) တစ်ခုတည်းကို မူလတန်းထားသည်။  
+5. သုတေသနသမားများက ယင်း၏ အသက်က ၂,၄၀၀ နှစ်ထက် ပို၍ကြီးမားသည်ဟု ယူဆသည်။  
+6. ယင်းသည် မီးကပ်သင်္ကြန်တစ်ခုဖြစ်သော mycelium များဖြင့် တိုးတက်သည်။  
+7. မီးကပ်သင်္ကြန်များသည် အစာရှာဖွေရန်နှင့် သစ်တောကို ကျန်းမာရေးကောင်းမွန်စေရန် အားကောင်းသည်။  
+8. သင်သည် တစ်ခါတစ်ရံ သစ်တောတွင် ခြေလှမ်းသွားသည့်အခါ၊ သင်သည် သစ်တောအောက်တွင် တည်ရှိသည့် သစ်တောသစ်ကြီးကို ခံစားနေသည်ဟု မှတ်သားပါ။  
 
-Generated UTC: Wed Dec 16 13:21:21 UTC 2026
+**CAPTION**
+
+Generated UTC: Thu Dec 17 08:16:34 UTC 2026
