@@ -1,29 +1,36 @@
 **TITLE**  
-The Giant Fungus That Covers 2,385 Acres!  
+The Brain Beats the Internet
 
 **HOOK**  
-Did you know there’s a living thing that’s bigger than a city? It’s a fungus!  
+Think the internet is the most connected thing on Earth? Think again!
 
 **SCRIPT_ENGLISH**  
-1. Meet the world's largest organism.  
-2. It's a fungus called *Armillaria ostoyae*.  
-3. It lives under the forest floor in Oregon, USA.  
-4. The single colony covers 2,385 acres—about the size of a small country.  
-5. Scientists think it’s over 2,400 years old.  
-6. It spreads by sending out underground threads called mycelium.  
-7. These threads hunt for food and keep the forest healthy.  
-8. Next time you hike, remember you’re walking over a living super‑giant!  
+(Clip 1 – quick zoom‑in on a brain graphic)  
+“Did you know that your brain has more connections than the entire internet?”  
+
+(Clip 2 – animated synapses firing)  
+“Your brain contains roughly 100 trillion synapses – that's 10,000 times more connections than all the servers in the world!”  
+
+(Clip 3 – split screen: brain on one side, a globe of servers on the other)  
+“So next time you’re scrolling, remember: you’re using a mind that’s a supercomputer in its own right.”  
+
+(Clip 4 – call to action)  
+“Like, share, and comment if you’re amazed by your own brain!”
 
 **SCRIPT_BURMESE**  
-1. ကမ္ဘာအကြီးဆုံး အဖွဲ့အစည်းကိုတွေ့လိုက်ပါ။  
-2. ဤအဖွဲ့သည် *Armillaria ostoyae* ဟုခေါ်သော သစ်တောဖာလပ်ဖြစ်သည်။  
-3. ယင်းသည် အမေရိကန်ပြည်ထောင်စုအိုရီဂန်ပြည်နယ်ရှိ သစ်တောအောက်တွင် တည်ရှိသည်။  
-4. တစ်ခုတည်းသော ဂိုဏ်းက ၂,၃၈၅ ပင်လယ်ကွက် (acre) တစ်ခုတည်းကို မူလတန်းထားသည်။  
-5. သုတေသနသမားများက ယင်း၏ အသက်က ၂,၄၀၀ နှစ်ထက် ပို၍ကြီးမားသည်ဟု ယူဆသည်။  
-6. ယင်းသည် မီးကပ်သင်္ကြန်တစ်ခုဖြစ်သော mycelium များဖြင့် တိုးတက်သည်။  
-7. မီးကပ်သင်္ကြန်များသည် အစာရှာဖွေရန်နှင့် သစ်တောကို ကျန်းမာရေးကောင်းမွန်စေရန် အားကောင်းသည်။  
-8. သင်သည် တစ်ခါတစ်ရံ သစ်တောတွင် ခြေလှမ်းသွားသည့်အခါ၊ သင်သည် သစ်တောအောက်တွင် တည်ရှိသည့် သစ်တောသစ်ကြီးကို ခံစားနေသည်ဟု မှတ်သားပါ။  
+(Clip 1 – brain graphic zoom)  
+“သင့်ရဲ့အင်တာနက်က မိုက်ကန်တစ်ခုထက်ပိုမိုဆက်သွယ်တယ်လို့ထင်လား? တစ်ခါတစ်ရံထပ်သတိထားပါ!”  
 
-**CAPTION**
+(Clip 2 – synapse animation)  
+“သင့်ရဲ့ဦးနှောက်မှာ ၁၀၀ တရီလီယံချပ် synapses ရှိတယ်။ ဒါက ကမ္ဘာအတွင်းရှိ server များထက် ၁၀,၀၀၀ ဆာလုံး ပိုများတဲ့အရာပါ!”  
 
-Generated UTC: Thu Dec 17 08:16:34 UTC 2026
+(Clip 3 – brain vs server globe)  
+“အဲဒီအချိန်မှာ scrolling လုပ်တဲ့အခါ သင့်ရဲ့အင်တာနက်ထဲက supercomputer ကိုသုံးနေတယ်ဆိုတာ မမေ့ပါနဲ့!”  
+
+(Clip 4 – call to action)  
+“Like, share, comment လုပ်ပြီး သင့်ရဲ့ ဦးနှောက်ကိုတစ်သက်လုံး အံ့သြကြီးစားပါ!”
+
+**CAPTION**  
+Mind‑blowing brain fact! 🧠💡
+
+Generated UTC: Fri Dec 18 07:57:16 UTC 2026
