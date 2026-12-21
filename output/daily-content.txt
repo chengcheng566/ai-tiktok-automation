@@ -1,13 +1,13 @@
 **TITLE**  
-The Giant Fungus That’s Bigger Than a Country!
+Eiffel Tower’s Secret Growth  
 
 **HOOK**  
-Ever heard of a fungus that’s as big as a small country? Let’s find out!
+Ever wondered why the Eiffel Tower gets a little taller in summer? Let’s find out!  
 
 **SCRIPT_ENGLISH**  
-Hey TikTok! Did you know the biggest living thing on Earth is a fungus? It’s called the Honey Fungus and lives in Oregon’s Blue Mountains. It’s over 2,400 years old and covers a massive 3.4 square miles— that’s about 8.8 square kilometers! Imagine one organism spanning that entire area. And the best part? It’s still growing, sending tiny threads underground that connect everything. Nature’s truly amazing. Drop a comment if you’d love to explore that forest!
+The Eiffel Tower is made of iron. When it gets hot, iron expands, so the tower stretches about 15 cm (6 inches) taller in the heat. In cold weather it shrinks back. That’s why you can see it a bit taller on a hot day!  
 
 **SCRIPT_BURMESE**  
-မင်္ဂလာပါ TikTok! သင်သိသလား ကမ္ဘာပေါ်ရှိ အကြီးဆုံး အသက်ရှင်သော ပင်ကိုယ်ဟာ Honey Fungus လို့ခေါ်
+Eiffel Tower သည် သံဖြ
 
-Generated UTC: Sun Dec 20 07:50:50 UTC 2026
+Generated UTC: Mon Dec 21 08:41:00 UTC 2026
